@@ -58,8 +58,7 @@ def solve(data):
         off[u + 1] = total
     to = [0] * m
     wt = [0] * m
-    cur = off[:-1]
-    cur = cur[:]  # writable copy of the per-node write cursors
+    cur = off[:-1][:]  # writable copy of the per-node write cursors
     idx = 3
     for _ in range(m):
         u = nums[idx]
